@@ -1,5 +1,5 @@
 更新时间,#genre#
-2026年11月30日17点00分,https://
+2026年11月29日17点00分,https://
 Webview,#genre#
 凤凰中文,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzw
 凤凰资讯,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzx
@@ -85,10 +85,6 @@ CGTN记录,webview://https://yangshipin.cn/tv/home?pid=600084781
 新疆12套,webview://https://www.xjtvs.com.cn/column/tv/434?channelId=23
 
 河南移动代理,#genre#
-CCTV1,https://10694.kstore.space/k-web/ku9/py/live/ku9/p.py?ip=http://183.204.3.142:17981&u=iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226936/1.m3u8?fmt=ts2hls
-CCTV1,https://10694.kstore.space/k-web/ku9/py/live/ku9/p.py?ip=http://183.204.3.142:17981&u=iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
-
-
 CCTV1,https://10694.kstore.space/k-web/ku9/py/live/ku9/p.py?ip=http://183.204.3.142:17981&u=http://39.135.168.5:80/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226936/1.m3u8?fmt=ts2hls
 CCTV1,https://10694.kstore.space/k-web/ku9/py/live/ku9/p.py?ip=http://183.204.3.142:17981&u=http://39.134.234.13:80/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
 CCTV2,https://10694.kstore.space/k-web/ku9/py/live/ku9/p.py?ip=http://183.204.3.142:17981&u=http://39.134.234.8:80/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226970/1.m3u8?fmt=ts2hls

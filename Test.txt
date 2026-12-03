@@ -1,4 +1,5 @@
-2026-12-03更新,https://
+更新时间,#genre#
+2026年12月03日17:30,https://
 Webview,#genre#
 凤凰中文,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzw
 凤凰资讯,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzx

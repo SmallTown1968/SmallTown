@@ -1,5 +1,4 @@
-更新时间,#genre#
-2026年12月1日17点00分,https://
+2026-12-03更新,https://
 Webview,#genre#
 凤凰中文,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzw
 凤凰资讯,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzx
@@ -3358,6 +3357,10 @@ CCTV16-4K,http://192.187.124.34:81/live/cctv164k.m3u8 $美国密苏里州堪萨�
 凤凰中文,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8 $泛播
 凤凰资讯,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476958.m3u8 $泛播
 凤凰香港,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476960.m3u8 $泛播
+
+凤凰中文,http://45.192.97.170:8880/play/37303.m3u8 $香港
+凤凰资讯,http://45.192.97.170:8880/play/37304.m3u8 $香港
+凤凰香港,http://45.192.97.170:8880/play/37305.m3u8 $香港
 
 凤凰中文,http://45.192.97.170:8880/play/1515.m3u8 $香港
 凤凰资讯,http://45.192.97.170:8880/play/1516.m3u8 $香港

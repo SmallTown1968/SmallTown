@@ -1,5 +1,5 @@
 更新时间,#genre#
-2026年12月03日17:30,https://
+2026年12月04日17:30,https://
 Webview,#genre#
 凤凰中文,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzw
 凤凰资讯,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzx
@@ -3351,6 +3351,10 @@ CCTV16-4K,http://192.187.124.34:81/live/cctv164k.m3u8 $美国密苏里州堪萨�
 来源：https://show.188766.xyz/，生成通用订阅链接https://bc.188766.xyz/?ip=，下载，改名m3u，转txt
 
 港台卫视,#genre#
+凤凰中文,https://cc.123.rr.kg/163189/fhzw $泛播
+凤凰资讯,https://cc.123.rr.kg/163189/fhzx $泛播
+凤凰香港,https://cc.123.rr.kg/163189/fhhk $泛播
+
 凤凰中文,http://l8221706.dpdns.org/fhx.php?id=fhzw $美国加利福尼亚州洛杉矶
 凤凰资讯,http://l8221706.dpdns.org/fhx.php?id=fhzx $美国加利福尼亚州洛杉矶
 凤凰香港,http://l8221706.dpdns.org/fhx.php?id=fhhk $美国加利福尼亚州洛杉矶

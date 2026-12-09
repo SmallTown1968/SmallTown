@@ -1,5 +1,5 @@
 更新时间,#genre#
-2026年12月08日17:30,https://
+2026年12月09日17:30,https://
 河南地区,#genre#
 河南卫视,https://tv1288.xyz/hntv.php?id=hnws
 河南都市,https://tv1288.xyz/hntv.php?id=hnds
@@ -89,9 +89,6 @@ CETV1,http://8.134.101.151/live/ysp-cetv1.m3u8
 新疆卫视,http://8.134.101.151/live/ysp-xjws.m3u8
 
 Webview,#genre#
-凤凰中文,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzw
-凤凰资讯,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhzx
-凤凰香港,https://gitee.com/smalltown240730/240730/raw/master/ku9js/k-web/ku9/js/fenghuangxiu.js?id=fhhk
 CCTV1,webview://https://yangshipin.cn/tv/home?pid=600001859
 CCTV2,webview://https://yangshipin.cn/tv/home?pid=600001800
 CCTV3,webview://https://yangshipin.cn/tv/home?pid=600001801

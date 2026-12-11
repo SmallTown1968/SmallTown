@@ -1,5 +1,5 @@
 更新时间,#genre#
-2026年12月10日17:30,https://
+2026年12月11日17:30,https://
 河南移动,#genre#
 CCTV1,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226917/1.m3u8?fmt=ts2hls
 CCTV2,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226970/1.m3u8?fmt=ts2hls
@@ -1718,6 +1718,7 @@ CCTV16-4K,http://192.187.124.34:81/live/cctv164k.m3u8 $美国密苏里州堪萨�
 浙江卫视4K,https://play-qukan.cztv.com/live/1758879019692345.m3u8
 北京卫视4K,http://106.53.99.30/tv/bj.php?id=bjws4k
 北京卫视4K,http://139.ye23.vip/dl/btv2502.php?id=bjws4
+江苏卫视4K,http://121.40.201.125/live2/jstv.m3u8?id=jsws4k&app=com.dsb.tvhd&version=1.4.9&mac=l1:1l:l1:1l:l1:1l&ev=20250805&nwtime=1796967530&sign=6c722dee49a17e048f9a4e5243ba4d7a
 江苏卫视4K,http://124.116.170.138:8081/rtp/239.111.205.64:5140
 江苏卫视4K,http://ddns.xryo.cn:8888/udp/239.111.205.64:5140
 广东卫视4K,http://124.116.170.138:8081/rtp/239.111.205.103:5140

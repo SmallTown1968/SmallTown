@@ -1,5 +1,5 @@
 更新时间,#genre#
-2026年12月11日17:30,https://
+2026年12月12日17:30,http://ica.wt.trustasia.com/TrustAsiaDVTLSRSACA2024.crt0@
 河南移动,#genre#
 CCTV1,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226917/1.m3u8?fmt=ts2hls
 CCTV2,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226970/1.m3u8?fmt=ts2hls

@@ -1,5 +1,69 @@
 更新时间,#genre#
-2026年12月15日17:30,http://8.138.7.223/tv/gitv.php?id=1&ext=.m3u8
+2026年12月20日17:30,http://8.138.7.223/tv/gitv.php?id=1&ext=.m3u8
+广州市阿里云,#genre#
+CCTV1,http://8.138.7.223/tv/gitv.php?id=1&ext=.m3u8
+CCTV2,http://8.138.7.223/tv/gitv.php?id=2&ext=.m3u8
+CCTV3,http://8.138.7.223/tv/gitv.php?id=3&ext=.m3u8
+CCTV4,http://8.138.7.223/tv/gitv.php?id=4&ext=.m3u8
+CCTV5,http://8.138.7.223/tv/gitv.php?id=5&ext=.m3u8
+CCTV5+,http://8.138.7.223/tv/gitv.php?id=6&ext=.m3u8
+CCTV6,http://8.138.7.223/tv/gitv.php?id=7&ext=.m3u8
+CCTV7,http://8.138.7.223/tv/gitv.php?id=8&ext=.m3u8
+CCTV8,http://8.138.7.223/tv/gitv.php?id=9&ext=.m3u8
+CCTV9,http://8.138.7.223/tv/gitv.php?id=10&ext=.m3u8
+CCTV10,http://8.138.7.223/tv/gitv.php?id=11&ext=.m3u8
+CCTV11,http://8.138.7.223/tv/gitv.php?id=12&ext=.m3u8
+CCTV12,http://8.138.7.223/tv/gitv.php?id=13&ext=.m3u8
+CCTV13,http://8.138.7.223/tv/gitv.php?id=14&ext=.m3u8
+CCTV14,http://8.138.7.223/tv/gitv.php?id=15&ext=.m3u8
+CCTV15,http://8.138.7.223/tv/gitv.php?id=16&ext=.m3u8
+CCTV17,http://8.138.7.223/tv/gitv.php?id=17&ext=.m3u8
+北京卫视,http://8.138.7.223/tv/gitv.php?id=18&ext=.m3u8
+天津卫视,http://8.138.7.223/tv/gitv.php?id=19&ext=.m3u8
+辽宁卫视,http://8.138.7.223/tv/gitv.php?id=20&ext=.m3u8
+湖南卫视,http://8.138.7.223/tv/gitv.php?id=21&ext=.m3u8
+浙江卫视,http://8.138.7.223/tv/gitv.php?id=22&ext=.m3u8
+东方卫视,http://8.138.7.223/tv/gitv.php?id=23&ext=.m3u8
+安徽卫视,http://8.138.7.223/tv/gitv.php?id=24&ext=.m3u8
+江苏卫视,http://8.138.7.223/tv/gitv.php?id=25&ext=.m3u8
+26,http://8.138.7.223/tv/gitv.php?id=26&ext=.m3u8
+山东卫视,http://8.138.7.223/tv/gitv.php?id=27&ext=.m3u8
+黑龙江卫视,http://8.138.7.223/tv/gitv.php?id=28&ext=.m3u8
+吉林卫视,http://8.138.7.223/tv/gitv.php?id=29&ext=.m3u8
+湖北卫视,http://8.138.7.223/tv/gitv.php?id=30&ext=.m3u8
+河北卫视,http://8.138.7.223/tv/gitv.php?id=31&ext=.m3u8
+32,http://8.138.7.223/tv/gitv.php?id=32&ext=.m3u8
+广东卫视,http://8.138.7.223/tv/gitv.php?id=33&ext=.m3u8
+深圳卫视,http://8.138.7.223/tv/gitv.php?id=34&ext=.m3u8
+35,http://8.138.7.223/tv/gitv.php?id=35&ext=.m3u8
+江西卫视,http://8.138.7.223/tv/gitv.php?id=36&ext=.m3u8
+四川卫视,http://8.138.7.223/tv/gitv.php?id=37&ext=.m3u8
+重庆卫视,http://8.138.7.223/tv/gitv.php?id=38&ext=.m3u8
+贵州卫视,http://8.138.7.223/tv/gitv.php?id=39&ext=.m3u8
+云南卫视,http://8.138.7.223/tv/gitv.php?id=40&ext=.m3u8
+41,http://8.138.7.223/tv/gitv.php?id=41&ext=.m3u8
+42,http://8.138.7.223/tv/gitv.php?id=42&ext=.m3u8
+内蒙古卫视,http://8.138.7.223/tv/gitv.php?id=43&ext=.m3u8
+宁夏卫视,http://8.138.7.223/tv/gitv.php?id=44&ext=.m3u8
+山西卫视,http://8.138.7.223/tv/gitv.php?id=45&ext=.m3u8
+46,http://8.138.7.223/tv/gitv.php?id=46&ext=.m3u8
+47,http://8.138.7.223/tv/gitv.php?id=47&ext=.m3u8
+西藏卫视,http://8.138.7.223/tv/gitv.php?id=48&ext=.m3u8
+新疆卫视,http://8.138.7.223/tv/gitv.php?id=49&ext=.m3u8
+青海卫视,http://8.138.7.223/tv/gitv.php?id=50&ext=.m3u8
+厦门卫视,http://8.138.7.223/tv/gitv.php?id=51&ext=.m3u8
+兵团卫视,http://8.138.7.223/tv/gitv.php?id=52&ext=.m3u8
+53,http://8.138.7.223/tv/gitv.php?id=53&ext=.m3u8
+54,http://8.138.7.223/tv/gitv.php?id=54&ext=.m3u8
+55,http://8.138.7.223/tv/gitv.php?id=55&ext=.m3u8
+56,http://8.138.7.223/tv/gitv.php?id=56&ext=.m3u8
+CETV2,http://8.138.7.223/tv/gitv.php?id=57&ext=.m3u8
+CETV4,http://8.138.7.223/tv/gitv.php?id=58&ext=.m3u8
+金鹰卡通,http://8.138.7.223/tv/gitv.php?id=59&ext=.m3u8
+卡酷少儿,http://8.138.7.223/tv/gitv.php?id=60&ext=.m3u8
+CCTV1SD,http://8.138.7.223/tv/gitv.php?id=61&ext=.m3u8
+山东教育,http://8.138.7.223/tv/gitv.php?id=62&ext=.m3u8
+
 河南移动,#genre#
 CCTV1,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226917/1.m3u8?fmt=ts2hls
 CCTV2,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226970/1.m3u8?fmt=ts2hls
@@ -689,6 +753,7 @@ CCTV13,http://cfss.cc/cdn/dy/cctv_video.flv $抖音小央视频
 
 CCTV1,http://149.88.74.169:89/cctv/cntv.php?id=1 $乡村电视
 
+CCTV1,http://63.141.230.178/live/cctv1hd.m3u8 $美国密苏里州堪萨斯城
 CCTV1,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd $美国密苏里州堪萨斯城
 CCTV2,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd $美国密苏里州堪萨斯城
 CCTV3,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd $美国密苏里州堪萨斯城

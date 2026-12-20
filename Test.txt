@@ -1,5 +1,9 @@
 更新时间,#genre#
 2026年12月20日17:30,http://8.138.7.223/tv/gitv.php?id=1&ext=.m3u8
+泛播,#genre#
+CCTV1,http://go.kdsvip.top/ysp/cctv1
+黑龙江卫视,http://go.kdsvip.top/ysp/hljws
+
 广州市阿里云,#genre#
 CCTV1,http://8.138.7.223/tv/gitv.php?id=1&ext=.m3u8
 CCTV2,http://8.138.7.223/tv/gitv.php?id=2&ext=.m3u8
